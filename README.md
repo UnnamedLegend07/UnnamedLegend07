@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Priyam 👋
 
-<!--
-**UnnamedLegend07/UnnamedLegend07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Programmer · Lua & Python · Aspiring security engineer**
 
-Here are some ideas to get you started:
+I build games and game systems on [Roblox](https://www.roblox.com) (Luau) and write Python tooling on the side. Currently leveling up in offensive security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 What I work with
+
+- **Luau / Lua** — Roblox game systems: GUIs, remotes, data handling
+- **Python** — automation, scripting, and my voice-assistant project (in progress)
+- **Linux** — daily driver, learning the command line the hard way
+- **Security** — networking fundamentals, working through CTFs and home labs
+
+## 🚧 Current projects
+
+| Project | What it is | Status |
+| --- | --- | --- |
+| [Roblox shop system](https://github.com/YOUR_USERNAME/YOUR_REPO) | Clean, server-validated shop GUI for Roblox | In progress |
+| E.D.I.T.H. | Voice-controlled desktop assistant (Python) | On pause — will resume |
+
+## 🌱 Currently learning
+
+- Git & CI (this profile is part of the journey)
+- Python security tooling
+- Math. Always math.
+
+## 📫 Reach me
+
+- GitHub Issues / Discussions on any of my repos
+## Mail - priyamch@gmail.com | Discord - UnnamedLegend07
+
+---
+
+*This profile is a work in progress — the best repos are the ones still being committed to.*
