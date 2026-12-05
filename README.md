@@ -27,7 +27,7 @@ I build games and game systems on [Roblox](https://www.roblox.com) (Luau) and wr
 ## 📫 Reach me
 
 - GitHub Issues / Discussions on any of my repos
-## Mail - priyamch@gmail.com | Discord - UnnamedLegend07
+## Mail - priyamch606207@gmail.com | Discord - UnnamedLegend07
 
 ---
 
