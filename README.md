@@ -15,7 +15,7 @@ I build games and game systems on [Roblox](https://www.roblox.com) (Luau) and wr
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [Roblox shop system](https://github.com/YOUR_USERNAME/YOUR_REPO) | Clean, server-validated shop GUI for Roblox | In progress |
+| [Roblox shop system](https://github.com/UnnamedLegend07/roblox-shop-system) | Clean, server-validated shop GUI for Roblox | In progress |
 | E.D.I.T.H. | Voice-controlled desktop assistant (Python) | On pause — will resume |
 
 ## 🌱 Currently learning
