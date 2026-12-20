@@ -16,7 +16,7 @@ I build games and game systems on [Roblox](https://www.roblox.com) (Luau) and wr
 | Project | What it is | Status |
 | --- | --- | --- |
 | [INA-Security](https://github.com/UnnamedLegend07/INA-Security) | Admin panel + anti-exploit tripwire for Roblox, with CI linting | Live — CI green |
-| [Roblox shop system](https://github.com/UnnamedLegend07/roblox-shop-system) | Clean, server-validated shop GUI for Roblox | In progress |
+| [Roblox shop system](https://github.com/UnnamedLegend07/roblox-shop-system) | Clean, server-validated shop GUI for Roblox | Under Development |
 | **Untitled** | A more powerful personal project — staying quiet until it earns its name | In secret development |
 
 ## 🌱 Currently learning
