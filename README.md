@@ -7,16 +7,17 @@ I build games and game systems on [Roblox](https://www.roblox.com) (Luau) and wr
 ## 🔧 What I work with
 
 - **Luau / Lua** — Roblox game systems: GUIs, remotes, data handling
-- **Python** — automation, scripting, and my voice-assistant project (in progress)
-- **Linux** — daily driver, learning the command line the hard way
-- **Security** — networking fundamentals, working through CTFs and home labs
+- **Python** — automation and security scripting
+- **Windows + Linux** — command line fluency, dual-booting, system hardening
+- **Security** — networking fundamentals, anti-exploit design, CTFs and home labs
 
 ## 🚧 Current projects
 
 | Project | What it is | Status |
 | --- | --- | --- |
+| [INA-Security](https://github.com/UnnamedLegend07/INA-Security) | Admin panel + anti-exploit tripwire for Roblox, with CI linting | Live — CI green |
 | [Roblox shop system](https://github.com/UnnamedLegend07/roblox-shop-system) | Clean, server-validated shop GUI for Roblox | In progress |
-| E.D.I.T.H. | Voice-controlled desktop assistant (Python) | On pause — will resume |
+| **Untitled** | A more powerful personal project — staying quiet until it earns its name | In secret development |
 
 ## 🌱 Currently learning
 
@@ -27,7 +28,7 @@ I build games and game systems on [Roblox](https://www.roblox.com) (Luau) and wr
 ## 📫 Reach me
 
 - GitHub Issues / Discussions on any of my repos
-## Mail - priyamch606207@gmail.com | Discord - UnnamedLegend07
+- Mail - priyamch606207@gmail.com | Discord - UnnamedLegend07
 
 ---
 
